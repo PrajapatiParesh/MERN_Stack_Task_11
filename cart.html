@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logoImage">
+                <a href="index.html"><img height="30" src="Images/logo_transparent.png" alt="Thala 7 Sneakers Logo"></a>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Brands ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" class="dropdown-link">Comet</a></li>
+                            <li><a href="#" class="dropdown-link">Gully Labs</a></li>
+                            <li><a href="#" class="dropdown-link">Ludic</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">More ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="products.html" class="dropdown-link">Products</a></li>
+                            <li><a href="cart.html" class="dropdown-link">Cart</a></li>
+                            <li><a href="payment.html" class="dropdown-link">Payment</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="rightMenu">
+                <div class="searchInput">                    
+                    <img width="20" src="Images/magnifying_glass.png" alt="">
+                    <input type="text" placeholder="Search">
+                </div>
+                <div class="cartSection">
+                    <a href="cart.html">
+                        <img width="30" src="Images/cart_icon.png" alt="">
+                    </a>
+                    <span>0</span>
+                </div>
+                <div class="profile">
+                    <img width="40" src="Images/profile_image.png" alt="Profile Image">
+                </div>                
+                <button class="btnHamburger">
+                    <img width="30" height="30" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzMID-oOiTo_D0iyQBZjcGFXvYUCWCaBHnWp-8tiHEdA&s=10" alt="Hamburger Menu Icon">
+                </button>
+                <div class="hamburgerMenu">
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">Brands ▾</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#" class="dropdown-link">Comet</a></li>
+                                <li><a href="#" class="dropdown-link">Gully Labs</a></li>
+                                <li><a href="#" class="dropdown-link">Ludic</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">More ▾</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="products.html" class="dropdown-link">Products</a></li>
+                                <li><a href="cart.html" class="dropdown-link">Cart</a></li>
+                                <li><a href="payment.html" class="dropdown-link">Payment</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <p class="headingShoppingCart">Shopping Cart</p>
+        <div class="mainCart">
+            <div class="leftCart">
+                <table class="tblShoppingCart">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Quantity</th>
+                            <th>Price</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Seven by M.S.Dhoni Women's Hogun Multi-Color Running Shoes</td>
+                            <td class="colQuantity">
+                                <button class="btnMinus">-</button>
+                                <p class="numberQuantity">1</p>
+                                <button class="btnPlus">+</button>
+                            </td>
+                            <td>₹ 4,999</td>
+                            <td><button class="btnRemove">x</button></td>
+                        </tr>
+                        <tr>
+                            <td>Seven by M.S.Dhoni Women's Hogun Multi-Color Running Shoes</td>
+                            <td class="colQuantity">
+                                <button class="btnMinus">-</button>
+                                <p class="numberQuantity">1</p>
+                                <button class="btnPlus">+</button>
+                            </td>
+                            <td>₹ 4,999</td>
+                            <td><button class="btnRemove">x</button></td>
+                        </tr>
+                        <tr>
+                            <td>Seven by M.S.Dhoni Women's Hogun Multi-Color Running Shoes</td>
+                            <td class="colQuantity">
+                                <button class="btnMinus">-</button>
+                                <p class="numberQuantity">1</p>
+                                <button class="btnPlus">+</button>
+                            </td>
+                            <td>₹ 4,999</td>
+                            <td><button class="btnRemove">x</button></td>
+                        </tr>
+                        <tr>
+                            <td>Seven by M.S.Dhoni Women's Hogun Multi-Color Running Shoes</td>
+                            <td class="colQuantity">
+                                <button class="btnMinus">-</button>
+                                <p class="numberQuantity">1</p>
+                                <button class="btnPlus">+</button>
+                            </td>
+                            <td>₹ 4,999</td>
+                            <td><button class="btnRemove">x</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="rightCart">
+                <div class="priceDetails">
+
+                    <table class="tblpriceBreakup">
+                        <tr>
+                            <td colspan="2"><label for="couponCode" class="lblCouponCode">Enter Coupon code</label></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" placeholder="COUPON CODE" id="couponcode" class="txtCouponCode"></td>
+                            <td><button class="btnApplyCoupon">Apply Coupon</button></td>
+                        </tr>
+                        <tr>
+                            <td>Sub Total</td>
+                            <td>₹4,700</td>
+                        </tr>
+                        <tr>
+                            <td>Taxes(if applicable)</td>
+                            <td>₹299</td>
+                        </tr>
+                        <tr>
+                            <td>Discount</td>
+                            <td>₹0</td>
+                        </tr>
+                        <tr>
+                            <td>Total</td>
+                            <td>₹4,999</td>
+                        </tr>
+                    </table>
+
+                </div>
+                
+                <div class="secPayNow"><button class="btnPayNow">Pay Now ₹4,999</button></div>
+
+                <div class="secPayments">
+                    <img class="imgPayment" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKtsV8yv9AP1TlRcFR4v4TLy0gdAtxUYGInMVpRRuVSg&s=10" alt="Secure SSL Encryption">
+                    <img class="imgPayment" src="https://upload.wikimedia.org/wikipedia/commons/8/89/Razorpay_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Razorpay">
+                    <img class="imgPayment" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYJ4BVjSGxJIMKk7UcV7ql0X5E-9MFI-jXmi-pi7Y-sA&s=10" alt="Secure Payment">
+                </div>
+            </div>
+        </div>
+        
+        <div class="secContinueShopping">
+            <a href="#" class="continueShopping">< Continue Shopping</a>
+        </div>
+    </div>   
+</body>
+</html>

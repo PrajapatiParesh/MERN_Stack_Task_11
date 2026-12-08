@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mainContainer">
+        <div class="leftContainer">
+            <p class="headingCheckout">Checkout</p>
+
+            <p class="contactDetails">Contact Details</p>
+            <div class="secContactDetails">
+                <label for="email">Email ID</label>
+                <input type="email" id="email" class="txtEmail" placeholder="John Doe">
+            </div>
+
+            <p class="payment">Payment</p>
+            <div class="secPayment">
+                <div class="paymentTypes">
+                    <div class="paymentMethod selectedPayment">
+                        <img class="imgPaymentMethod" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC6kt1WH__nklwi445m6LHYMvvMp57OEr-HmfGH4Yjdg&s=10" alt="Card">
+                        <p class="txtPaymentMethod">Card</p>
+                    </div>
+                    <div class="paymentMethod">
+                        <img class="imgPaymentMethod" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM8k3wcou0CDmEJfbjh-rLL0ktawuA137hRhBDu4uyDg&s=10" alt="Crypto">
+                        <p class="txtPaymentMethod">Crypto</p>
+                    </div>
+                    <div class="paymentMethod">
+                        <img class="imgPaymentMethod" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6SPmAnyrcQOBHSQ17SVm6yhgyuWrqxj6vXpeD0lsNRQ&s=10" alt="Bank">
+                        <p class="txtPaymentMethod">Bank</p>
+                    </div>
+                    <div class="paymentMethod">
+                        <img class="imgPaymentMethod" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdlyH4ZRLrBMcugki_RvBKUEvn-gqPwEwiCaDprTaHsw&s=10" alt="Other">
+                    </div>
+                </div> 
+
+                <div class="SecCardNumber">
+                    <label for="cardNumber">Card Number</label>
+                    <input type="text" id="cardNumber" class="txtCardNumber" placeholder="0000-0000-0000-0000">
+                </div>
+
+                <div class="remainingInputs">
+                    <div>
+                        <label for="expiry">Expiry</label>
+                        <input type="text" id="expiry" class="txtExpiry" placeholder="MM/YY">
+                    </div>
+                    <div>
+                        <label for="ccv">CCV</label>
+                        <input type="text" id="ccd" class="txtccv" placeholder="***">
+                    </div>
+                    <div>
+                        <label for="country">Country</label>
+                        <select name="country" id="country" class="cbCountry">
+                            <option value="india">India</option>
+                            <option value="us">US</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="canada">Canada</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="zip">Zip</label>
+                        <input type="text" id="zip" class="txtZip" placeholder="XXXXXX">
+                    </div>
+                </div>
+                           
+            </div>
+        </div>
+        <div class="rightContainer">                    
+                    <p class="txtOrderSummary">Order Summary</p>
+                    <div class="priceDetails">
+
+                        <table class="tblpriceBreakup">
+                            <tr>
+                                <td colspan="2"><label for="couponCode" class="lblCouponCode">Enter Coupon code</label></td>
+                            </tr>
+                            <tr>
+                                <td><input type="text" placeholder="COUPON CODE" id="couponcode" class="txtCouponCode"></td>
+                                <td><button class="btnApplyCoupon">Apply Coupon</button></td>
+                            </tr>
+                            <tr>
+                                <td>Sub Total</td>
+                                <td>₹4,700</td>
+                            </tr>
+                            <tr>
+                                <td>Taxes(if applicable)</td>
+                                <td>₹299</td>
+                            </tr>
+                            <tr>
+                                <td>Discount</td>
+                                <td>₹0</td>
+                            </tr>
+                            <tr>
+                                <td>Total</td>
+                                <td>₹4,999</td>
+                            </tr>
+                        </table>
+
+                    </div>
+                    
+                    <div class="secPayNow"><button class="btnPayNow">Pay Now ₹4,999</button></div>
+
+                    <div class="secPayments">
+                        <img class="imgPayment" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKtsV8yv9AP1TlRcFR4v4TLy0gdAtxUYGInMVpRRuVSg&s=10" alt="Secure SSL Encryption">
+                        <img class="imgPayment" src="https://upload.wikimedia.org/wikipedia/commons/8/89/Razorpay_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Razorpay">
+                        <img class="imgPayment" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYJ4BVjSGxJIMKk7UcV7ql0X5E-9MFI-jXmi-pi7Y-sA&s=10" alt="Secure Payment">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

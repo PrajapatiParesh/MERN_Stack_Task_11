@@ -1,0 +1,876 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-image: url('Images/banner_image.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 2% 5%;
+    height: 80vh;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10%;
+    font-size: 1.5em;
+}
+
+.menu ul li{
+    text-wrap: nowrap;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: black;
+}
+
+.rightMenu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.searchInput{
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.searchInput img{
+    position: relative;
+    left: 10%;
+    bottom: 0;
+}
+.searchInput input{
+    padding: 9px 0px 9px 30px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.cartSection{
+    border: 2px solid black;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 5px;
+}
+
+.cartSection a{
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+    align-items: center;
+}
+
+.profile img{
+    border: 2px solid black;
+    border-radius: 50%;    
+}
+
+.nav-item {
+    position: relative; /* Anchors the dropdown menu to this item */
+  }
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%; /* Places it directly below the parent link */
+    left: 0;
+    background-color: #ffffff;
+    width: auto;
+    list-style: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 0 0 6px 6px;
+    
+    /* Hidden State */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.2s ease;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+
+  /* Show Dropdown on Hover or Keyboard Focus */
+  .nav-item:hover .dropdown-menu,
+  .nav-item:focus-within .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  /* Dropdown Links */
+  .dropdown-link {
+    display: block;
+    color: #1e293b;
+    text-decoration: none;
+    padding: 12px 16px;
+    font-size: 14px;
+    transition: background-color 0.2s;
+  }
+
+  .dropdown-link:hover,
+  .dropdown-link:focus {
+    background-color: #f1f5f9;
+    color: #0284c7;
+  }
+
+.btnHamburger{
+    display: none;
+}
+
+.btnHamburger:focus + .hamburgerMenu{
+    display: block;
+}
+
+.hamburgerMenu{
+    width: 50vw;
+    height: 100vh;
+    background-color: darkorange;
+    position: absolute;
+    top: 0;
+    right: 0;
+    align-content: center;
+    display: none;
+}
+
+.hamburgerMenu ul{
+    display: flex;
+    list-style: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+    font-size: 1.5em;
+}
+
+.hamburgerMenu ul li{
+    text-wrap: nowrap;  
+}
+
+.hamburgerMenu ul li a{
+    text-decoration: none;
+    color: black;
+}
+
+  main{
+    display: flex;
+    /* border: 1px solid black; */
+    justify-content: space-around;
+    align-items: center;
+    height: 100%;
+  }
+
+.left, .right{
+    flex-basis: 50%;
+  }
+
+.title{
+    font-size: 4em;
+    padding: 10px 0;
+}
+
+.description{
+    font-size: 1.5em;
+    text-align: justify;
+    padding: 10px 0;
+}
+
+
+.shopnow{
+    background-color: #0284c7;
+    width: 50%;
+    padding: 5%;
+    border: 0;
+    border-radius: 50px;
+    background-color: #1e293b;
+    color: white;
+    font-size: 1em;
+}
+  .right img{
+    object-fit: fill;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+footer
+{
+    background-color: darkorange;
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    padding: 10px;
+    height: 20vh;
+}
+
+.footerSection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+.imgFooter{
+    width: 50px;
+}
+
+.footetTextTop{
+    font-size: 2em;
+    font-weight: bolder;
+}
+
+.footetTextBottom{
+    font-size: 1em;
+}
+
+/* Products CSS */
+
+.navigationDetails{
+    color: gray;
+    font-size: 1.5em;
+    /* padding: 10px; */
+    margin-top: 50px;
+}
+
+.productsFooter{
+    flex-direction: row;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+    height: 20vh;
+    width: 100%;
+    overflow-x: auto;
+}
+
+.footerImgs, .footerProductImgs{
+    background-color: #eae8e8;
+    width: 15vw;
+    height: 12vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 200px;
+}
+
+.imgProduct{
+    width: 90%;
+    height: 90%;
+}
+
+.productTitle{
+    font-size: 2em;
+    padding: 10px 0;
+}
+
+.productDescription{
+    font-size: 1em;
+    padding: 10px 0;
+}
+
+.addToCart{
+    background-color: darkorange;
+    border: 0;
+    width: 25%;
+    border-radius: 10px;
+    padding: 20px 10px;
+    color: white;
+    font-weight: bolder;
+}
+
+.items{
+    padding: 15px;
+    background-color: #eae8e8;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.priceAndDiscountDetails{
+    display: flex;
+    align-items: center;
+}
+
+.price, .discount{
+    flex-basis: 50%;
+}
+
+.price{
+    font-size: 2em;
+    color: blue;
+    text-align: center;
+}
+
+.discount{
+    font-size: 2em;
+    color: green;
+}
+
+.leftSnekerImage{
+    object-fit: cover;
+    /* width: 40%; */
+    align-self: center;
+  }
+
+  .productMain{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .productLeft, .productRight{
+    flex-basis: 50vw;
+  }
+
+  /* Cart Page */
+.headingShoppingCart{
+    font-size: 2.5em;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #212121;
+    padding: 10px 0px 0px;
+}
+
+.mainCart{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.leftCart, .rightCart{
+    flex-basis: 50vw;
+}
+
+.leftCart{
+    justify-self: flex-start;
+}
+  
+.tblShoppingCart{
+    width: 100%;
+    text-align: center;
+    text-wrap: nowrap;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.tblShoppingCart thead tr th{
+    color: #9a9a9a;
+    padding: 10px;
+    border-bottom: 1px solid #9a9a9a;
+}
+
+.tblShoppingCart thead tr th:nth-child(1){
+    text-align: start;
+}
+
+.tblShoppingCart tbody tr td{
+    padding: 10px;
+    color: #4b4b4b;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.colQuantity{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.btnMinus, .btnPlus{
+    padding: 0px 2px;
+    margin: 2px;
+    border: 0px;
+    background-color: #00000000;
+    font-weight: bold;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.btnRemove{
+    color: red;
+    font-weight: bold;
+    font-family: cursive;
+    font-size: 1em;
+    border: 0px;
+    background-color: #00000000;
+    cursor: pointer;
+}
+
+.numberQuantity{
+    font-size: 1em;
+}
+
+.priceDetails{
+    border: 2px solid #e1e1e1;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+.lblCouponCode{
+    font-weight: bold;
+    color: #393939;
+}
+
+.txtCouponCode{
+    padding: 15px;
+    border-radius: 5px;
+    border: 2px solid #c7c7c7;
+    width: 100%;
+}
+
+.btnApplyCoupon{
+    background-color: #05abfe;
+    border: 0px;
+    border-radius: 10px;
+    width: 100%;
+    padding: 18px 0px;
+    color: white;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.tblpriceBreakup{
+    width: 100%;
+}
+
+.tblpriceBreakup tr td{
+    padding: 10px;
+    color: #9a9a9a;
+}
+
+.tblpriceBreakup tr td:nth-child(odd)
+{
+    text-align: start;
+    width: 70%;
+}
+
+.tblpriceBreakup tr td:nth-child(even)
+{
+ text-align: end;   
+}
+
+.tblpriceBreakup tr:last-child td{
+    color: #444444 !important;
+    font-size: 1.4em;
+    font-weight: bold;
+}
+
+.btnPayNow{
+    background-color: darkorange;
+    border: 0;
+    border-radius: 10px;
+    color: white;
+    width: 100%;
+    padding: 20px;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+.secPayNow{
+    margin: 10px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.secContinueShopping{
+    width: 100%;
+}
+
+.continueShopping{
+    font-size: 2em;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    color: #4b4b4b;
+}
+
+.secPayments{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px 0px;
+}
+
+.imgPayment{
+    width: 20%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Payment Page */
+
+.mainContainer{
+    display: flex;
+    height: 100%;
+    align-items: center;
+    height: 100vh;
+}
+
+.leftContainer, .rightContainer{
+    flex-basis: 50%;
+}
+
+.leftContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    align-self: flex-start;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.headingCheckout{
+    font-weight: bold;
+    font-size: 1em;
+    color: #9a9a9a;
+}
+
+.contactDetails, .payment{
+    font-size: 2em;
+    font-weight: bold;
+    color: #323232;
+}
+
+.txtEmail, .txtCardNumber{
+    width: 100%;
+    padding: 15px 10px;
+    margin: 10px 0px;
+    border-radius: 5px;
+    background-color: #ffe4ff;
+    border: 2px solid #9a9a9a;
+}
+
+.paymentTypes{
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20%;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.secPayment{
+    border: 2px solid #9a9a9a;
+    border-radius: 5px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.paymentMethod{
+    border: 2px solid #c9c9c9;
+    border-radius: 5px;
+    height: 8vh;
+    padding: 1px 10px;
+    align-content: center;
+}
+
+.selectedPayment{
+    border: 2px solid darkorange;
+    color: darkorange;
+}
+
+.imgPaymentMethod{
+    width: 30px;
+    margin: auto;
+}
+
+.remainingInputs{
+    display: grid;
+    grid-template-columns: 45% 45%;
+    gap: 5%;
+    justify-content: space-between;
+}
+
+.txtExpiry, .txtccv, .txtZip, .cbCountry{
+    width: 100%;
+    padding: 15px 10px;
+    margin: 10px 0px;
+    border-radius: 5px;
+    background-color: #ffe4ff;
+    border: 2px solid #9a9a9a;
+}
+
+
+.rightContainer{
+    background-color: #ffe4ff;
+    width: 100%;
+    height: 100%;
+    align-content: center;
+}
+
+.txtOrderSummary{
+    width: 100%;
+    padding: 25px;
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+  /* Tablet View */
+  @media (min-width:768px) and (max-width:1024px)
+  {    
+    .logoImage a img{
+        height: 15px;
+    }
+
+    .menu ul{
+        font-size: 1em;
+        gap: 5%;
+    }
+
+    .searchInput img{
+        left: 10%;
+    }
+
+    .searchInput input{
+        width: 70%;
+        padding: 2px 5px 2px 20px;
+    }
+
+    .cartSection a img{
+        width: 18px;
+    }
+
+    .profile img {
+        width: 25px;
+    }
+
+    .title{
+        font-size: 2.5em;
+    }
+
+    .description{
+        font-size: 1em;
+    }
+
+    .shopnow{
+        width: 40%;
+        padding: 10px;
+    }
+
+    footer{
+        grid-template-columns: 50% 50%;
+    }
+
+    .navigationDetails{
+        font-size: 1em;
+    }
+
+    .productLeft{
+        width: 50%;
+    }
+
+    .leftSnekerImage{
+        width: 100%;
+    }
+
+    .productTitle{
+        font-size: 1.5em;
+    }
+
+    .productDescription{
+        font-size: 1em;
+    }
+    
+    .priceAndDiscountDetails{
+        padding: 15px 0px;
+    }
+
+    .price{
+        font-size: 1.5em;
+    }
+
+    .discount{
+        font-size: 1em;
+    }
+
+    .items{
+        padding: 10px;
+    }
+
+    .addToCart{
+        width: 40%;
+        padding: 15px 10px;
+    }
+
+    .headingShoppingCart{
+        font-size: 2em;
+    }
+
+    .tblpriceBreakup tr td:nth-child(odd) {
+       width: 55%;
+    }
+    .continueShopping {
+        font-size: 1.5em;
+    }
+  }
+
+  /* Mobile View */
+  @media (max-width:767px)
+  {
+    .logoImage a img{
+        height: 15px;
+    }
+
+    .menu{
+        display: none;
+    }
+
+    .searchInput img{
+        left: 15%;
+    }
+
+    .searchInput input{
+        width: 80%;
+        padding: 2px 5px 2px 20px;
+    }
+
+    .cartSection a img{
+        width: 18px;
+    }
+
+    .profile img {
+        width: 25px;
+    }
+    
+    .btnHamburger{
+        border: 0px;
+        display: block;
+    }
+
+    .btnHamburger img{
+        display: block;
+    }
+
+    main{
+        flex-direction: column;
+        height: 60vh;
+    }
+
+    .title{
+        font-size: 2em;
+    }
+
+    .description{
+        font-size: 1em;
+    }
+
+    .shopnow{
+        width: 30%;
+        padding: 5px;
+    }
+
+    .left, .right{
+        flex-basis: auto;
+    }
+
+    footer{
+        grid-template-columns: 50% 50%;
+    }
+
+    .navigationDetails{
+        font-size: 0.8em;
+    }
+
+    .productLeft{
+        width: 50%;
+    }
+
+    .leftSnekerImage{
+        width: 100%;
+    }
+
+    .productTitle{
+        font-size: 1em;
+    }
+
+    .productDescription{
+        font-size: 0.8em;
+    }
+    
+    .priceAndDiscountDetails{
+        padding: 15px 0px;
+    }
+
+    .price{
+        font-size: 1em;
+    }
+
+    .discount{
+        font-size: 0.8em;
+    }
+
+    .items{
+        padding: 7px;
+    }
+
+    .addToCart{
+        width: 40%;
+        padding: 10px;
+    }
+
+    .headingShoppingCart{
+        font-size: 1.5em;
+        margin: 10px;
+    }
+
+    .mainCart{
+        flex-direction: column;
+    }
+
+    .leftCart, .rightCart{
+        flex-basis: auto;
+    }
+
+    .priceDetails{
+        margin: 10px 0px;
+    }
+
+    .secPayNow{
+        margin: 0px;
+    }
+
+    .secContinueShopping{
+        margin: 10px;
+    }
+
+    .tblpriceBreakup tr td:nth-child(odd) {
+       width: 55%;
+    }
+    .continueShopping {
+        font-size: 1em;
+    }
+
+    .mainContainer{
+        flex-direction: column;
+    }
+
+    .rightContainer{
+        padding: 20px;
+    }
+  }
